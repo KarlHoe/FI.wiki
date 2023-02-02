@@ -1,0 +1,3 @@
+Welcome to the FI wiki!
+
+Nice to see you on my site...
